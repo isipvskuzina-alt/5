@@ -1,0 +1,205 @@
+/* ===== Универсальный селектор ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== Селектор по тегу ===== */
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f2f5;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+h2 {
+    font-size: 18px;
+    color: #444;
+    margin-bottom: 10px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+/* ===== Селектор по классу ===== */
+.app {
+    max-width: 600px;
+    margin: 0 auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.block {
+    margin-bottom: 20px;
+}
+
+.emojis {
+    display: flex;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+/* ===== Селектор по ID ===== */
+#dateInput {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+#selectedMood {
+    font-size: 16px;
+    color: #333;
+    padding: 8px;
+    background: #f9f9f9;
+    border-radius: 5px;
+}
+
+#commentInput {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+    font-family: inherit;
+    min-height: 70px;
+    resize: vertical;
+}
+
+#saveBtn {
+    width: 100%;
+    padding: 12px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#saveBtn:hover {
+    background: #45a049;
+}
+
+#entriesList {
+    min-height: 50px;
+}
+
+/* ===== Селектор по атрибуту ===== */
+input[type="date"] {
+    cursor: pointer;
+}
+
+input[type="date"]:focus {
+    outline: none;
+    border-color: #4CAF50;
+}
+
+textarea:focus {
+    outline: none;
+    border-color: #4CAF50;
+}
+
+/* ===== Эмодзи ===== */
+.emoji {
+    width: 50px;
+    height: 50px;
+    font-size: 28px;
+    border: 3px solid #ddd;
+    border-radius: 50%;
+    background: white;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.emoji:hover {
+    transform: scale(1.1);
+}
+
+.emoji.active {
+    border-color: #4CAF50;
+    background: #e8f5e9;
+}
+
+/* ===== Запись ===== */
+.entry {
+    background: #f9f9f9;
+    padding: 12px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    border-left: 4px solid #4CAF50;
+}
+
+.entry .header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 5px;
+}
+
+.entry .date {
+    font-weight: bold;
+    font-size: 14px;
+    color: #333;
+}
+
+.entry .mood {
+    font-size: 24px;
+}
+
+.entry .comment {
+    color: #666;
+    font-size: 14px;
+}
+
+.entry .delete {
+    margin-top: 8px;
+    padding: 4px 12px;
+    background: #f44336;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.entry .delete:hover {
+    background: #d32f2f;
+}
+
+.empty {
+    text-align: center;
+    color: #999;
+    padding: 20px 0;
+}
+
+/* ===== Адаптив ===== */
+@media (max-width: 500px) {
+    .app {
+        padding: 15px;
+    }
+    
+    .emojis {
+        gap: 5px;
+    }
+    
+    .emoji {
+        width: 40px;
+        height: 40px;
+        font-size: 22px;
+    }
+}

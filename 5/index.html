@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дневник эмоций</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <h1>😊 Дневник эмоций</h1>
+        
+        <!-- Выбор даты -->
+        <div class="block">
+            <label>Дата:</label>
+            <input type="date" id="dateInput">
+        </div>
+
+        <!-- Эмоции -->
+        <div class="block">
+            <label>Как настроение?</label>
+            <div class="emojis">
+                <button class="emoji" data-mood="great">😍</button>
+                <button class="emoji" data-mood="good">😊</button>
+                <button class="emoji" data-mood="okay">😐</button>
+                <button class="emoji" data-mood="bad">😔</button>
+                <button class="emoji" data-mood="terrible">😢</button>
+            </div>
+            <div id="selectedMood">Выбрано: -</div>
+        </div>
+
+        <!-- Комментарий -->
+        <div class="block">
+            <label>Комментарий:</label>
+            <textarea id="commentInput" placeholder="Что произошло?"></textarea>
+        </div>
+
+        <!-- Кнопка -->
+        <button id="saveBtn">Сохранить</button>
+
+        <!-- Список записей -->
+        <div class="block">
+            <h2>Мои записи</h2>
+            <div id="entriesList"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
